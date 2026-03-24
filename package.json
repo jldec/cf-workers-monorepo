@@ -1,0 +1,19 @@
+{
+	"name": "cf-workers-monorepo",
+	"version": "0.0.0",
+	"private": true,
+	"scripts": {
+		"deploy": "pnpm -r deploy",
+		"dev": "pnpm -r dev",
+		"test": "pnpm -r test",
+		"types": "pnpm -r types"
+	},
+	"devDependencies": {
+		"@cloudflare/vitest-pool-workers": "^0.12.21",
+		"@cloudflare/workers-types": "^4.20260317.1",
+		"@types/node": "^25.5.0",
+		"typescript": "^5.9.3",
+		"vitest": "~3.2.4",
+		"wrangler": "^4.76.0"
+	}
+}
